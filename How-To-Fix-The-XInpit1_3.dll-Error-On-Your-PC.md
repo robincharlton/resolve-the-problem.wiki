@@ -5,7 +5,7 @@ In the following short article you will learn ways to fix the Xinput1_3.dll prob
 By using DLL files, here the Xinput1_3.dll file, several programs share precisely the same functionality.
 
 Imagine that you are working on Windows based computer and you are updating written documents in Microsoft Word. A particular DLL file in this situation makes sure the printing function won't load until eventually it's needed, or to be more precise, and soon you choose it's time to print this file. Once you select "Print", Microsoft Word contacts the printer DLL computer file, and it's placed in to he RAM then. If you wish to print a document in some other program, Acrobat Reader for example, that same printer DLL file is going to be used as well.
-
+![](http://cdn.dlldownloader.com/assets/uploads/images/en/dll/x/xinput1_3-dll/uninstalling-the-damaged-xinput1_3-dll-librarys-registry-from-the-system-for-64-.jpg)
 **How you get the dll errors?**
 
 Since the dll computer files are shared among numerous applications they work on an individual basis from the software program. Although this gives numerous advantages for application programmers, this splitting also provides an opportunity for complications to happen.
